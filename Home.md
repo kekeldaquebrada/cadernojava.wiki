@@ -58,6 +58,7 @@
   `println (myBoolean)`
   `println (myText)`
 `}`
+## Operadores matematicos kotlin
 
 `fun main() {`
   `var x = 13`
