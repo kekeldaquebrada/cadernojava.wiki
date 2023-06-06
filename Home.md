@@ -110,6 +110,7 @@ https://github.com/kekeldaquebrada/cadernojava/blob/main/classekotlin
 https://github.com/kekeldaquebrada/cadernojava/blob/main/classesjava
 
 ## 8 metodo java
+https://github.com/kekeldaquebrada/cadernojava/blob/main/metodojava
 
 ## 9 variaveis booleanas kotlin
 https://github.com/kekeldaquebrada/cadernojava/blob/main/variaveis%20booleanaskt
