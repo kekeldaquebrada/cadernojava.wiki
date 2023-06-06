@@ -114,3 +114,6 @@ https://github.com/kekeldaquebrada/cadernojava/blob/main/metodojava
 
 ## 9 variaveis booleanas kotlin
 https://github.com/kekeldaquebrada/cadernojava/blob/main/variaveis%20booleanaskt
+
+## 10 funçao kt
+https://github.com/kekeldaquebrada/cadernojava/blob/main/fun%C3%A7aokt
