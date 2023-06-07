@@ -117,3 +117,6 @@ https://github.com/kekeldaquebrada/cadernojava/blob/main/variaveis%20booleanaskt
 
 ## 10 funçao kt
 https://github.com/kekeldaquebrada/cadernojava/blob/main/fun%C3%A7aokt
+
+## 11 funçao kt( parametro e retorno)
+https://github.com/kekeldaquebrada/cadernojava/blob/main/funcoes3kt
