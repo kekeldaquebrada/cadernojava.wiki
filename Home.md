@@ -120,3 +120,6 @@ https://github.com/kekeldaquebrada/cadernojava/blob/main/fun%C3%A7aokt
 
 ## 11 funçao kt( parametro e retorno)
 https://github.com/kekeldaquebrada/cadernojava/blob/main/funcoes3kt
+
+## 12 classes2
+https://github.com/kekeldaquebrada/cadernojava/blob/main/classes2
