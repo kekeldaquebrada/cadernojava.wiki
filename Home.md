@@ -126,3 +126,6 @@ https://github.com/kekeldaquebrada/cadernojava/blob/main/classes2
 
 ## 13 calculadora
 https://github.com/kekeldaquebrada/cadernojava/blob/main/calculadora
+
+## 14 equaçaok
+https://github.com/kekeldaquebrada/cadernojava/blob/main/equa%C3%A7aoko
